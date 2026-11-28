@@ -21,7 +21,7 @@
 `https://www.linkedin.com/in/<your-handle>/`
 
 ### 5. GitHub project link *(Required)*
-`https://github.com/<your-github-username>/agntid-boundary-lab`
+`https://github.com/mohiddin-ahmed/agntid`
 *(Verify repository is **Public** before submitting!)*
 
 ### 6. Project title *(Required, max 100 characters)*
